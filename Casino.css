@@ -1,0 +1,73 @@
+body{
+    background-color: #0A0F1C ;
+}
+
+
+.menu{
+    background-color: #FFEB3B;
+    flex: 0 0 100%;
+    padding: 1em;
+}
+
+.textomenu{
+    font-family: 'Arial', sans-serif;
+    font-size: 1.1em;
+    color: #000000;
+    display: inline-block;
+    padding: 1em;
+    float: right;
+    
+}
+
+.textomenu:hover{
+    background-color: #D4AF37;
+    border-radius: 5px;
+    
+    
+}
+
+.imgmenu{
+    display: inline-block;
+    vertical-align: middle;
+}   
+
+
+.tituloprincipal{
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+    margin-top: 1em;
+}
+
+
+.juegos{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5em;
+    background-color: #FFEB3B;
+    border-radius: 3px;
+
+}
+
+.juego{
+    border-left: 1px solid #ffffff;
+    border-right: 1px solid #ffffff;
+    text-align: center;
+
+}
+
+.pies{
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #000000;
+}
+
+.piepagina{
+    background-color: #FFEB3B;
+    flex: 0 0 100%;
+    padding: 1em;
+    clear: both;
+    margin-top: 42vh;
+
+
+}
